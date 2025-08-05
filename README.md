@@ -1,132 +1,85 @@
-# IA Conversationnelle Instagram - Landing Page
+# Velvet IG Agent - Landing Page
 
-Landing page moderne et optimisée pour présenter votre solution d'IA conversationnelle Instagram.
+Landing page moderne pour Velvet IG Agent, une solution d'IA conversationnelle pour Instagram.
 
-## 🚀 Fonctionnalités
+## 🚀 Technologies utilisées
 
-- **Design moderne** : Interface sombre avec accents violets/pink rappelant Instagram
-- **Responsive** : Optimisé pour tous les appareils (mobile, tablette, desktop)
-- **Performance** : Chargement rapide avec Next.js et optimisations
-- **SEO optimisé** : Métadonnées complètes pour un bon référencement
-- **CTA optimisés** : Boutons d'appel à l'action stratégiquement placés
+- **Next.js 15** - Framework React avec App Router
+- **TypeScript** - Typage statique strict
+- **Tailwind CSS 4** - Framework CSS utilitaire
+- **React 19** - Bibliothèque UI
 
-## 🎨 Design
+## 📁 Structure du projet
 
-- **Couleurs** : Noir (#000000) avec touches violettes/pink (#8B5CF6, #EC4899)
-- **Typographie** : Inter (Google Fonts) pour une lisibilité optimale
-- **Style** : Moderne, tech, professionnel
-- **Animations** : Transitions fluides et hover effects
+```
+src/
+├── app/                    # App Router Next.js
+│   ├── layout.tsx         # Layout principal
+│   ├── page.tsx           # Page d'accueil
+│   └── globals.css        # Styles globaux
+└── components/            # Composants React
+    ├── Header.tsx         # Navigation
+    ├── HeroSection.tsx    # Section héro
+    ├── BenefitsSection.tsx # Avantages
+    ├── ProcessSection.tsx # Processus
+    ├── PricingSection.tsx # Tarifs
+    ├── TestimonialsSection.tsx # Témoignages
+    ├── CTASection.tsx     # Call-to-action
+    └── Footer.tsx         # Pied de page
+```
 
-## 📱 Sections
+## 🛠️ Installation et développement
 
-1. **Header** : Navigation + CTA principal
-2. **Hero** : Titre accrocheur + espace vidéo YouTube
-3. **Avantages** : 6 bénéfices clés + audience cible
-4. **Processus** : 4 étapes d'implémentation
-5. **Tarifs** : Offre claire (500€ + 99€/mois)
-6. **Témoignages** : Social proof + statistiques
-7. **CTA Final** : Appel à l'action puissant
-8. **Footer** : Liens + contact
+```bash
+# Installer les dépendances
+npm install
 
-## 🛠️ Technologies
+# Lancer le serveur de développement
+npm run dev
 
-- **Next.js 14** : Framework React moderne
-- **TypeScript** : Type safety
-- **Tailwind CSS** : Styling utility-first
-- **Responsive Design** : Mobile-first approach
+# Build de production
+npm run build
+
+# Lancer en production
+npm start
+
+# Vérifier le code
+npm run lint
+```
+
+## 🎨 Fonctionnalités
+
+- **Design responsive** - Optimisé mobile et desktop
+- **Performance optimisée** - Images lazy-loading, code splitting
+- **SEO optimisé** - Métadonnées complètes
+- **Accessibilité** - Navigation clavier, contrastes appropriés
+- **Animations fluides** - Transitions CSS et hover effects
 
 ## 🚀 Déploiement
 
-### Déploiement sur Netlify
+### Netlify
+1. Connectez votre dépôt GitHub à Netlify
+2. Configurez les paramètres de build :
+   - **Build command** : `npm run build`
+   - **Publish directory** : `.next`
+3. Déployez !
 
-1. **Connectez votre repository GitHub** :
-   - Allez sur [Netlify](https://netlify.com)
-   - Cliquez sur "New site from Git"
-   - Connectez votre compte GitHub
-   - Sélectionnez ce repository
+### Vercel
+1. Importez le projet depuis GitHub
+2. Vercel détectera automatiquement Next.js
+3. Déployez !
 
-2. **Configuration automatique** :
-   - Build command : `npm run build`
-   - Publish directory : `.next`
-   - Node version : 18 (ou plus récent)
+## 📝 Scripts disponibles
 
-3. **Variables d'environnement** (optionnel) :
-   - `NEXT_PUBLIC_SITE_URL` : URL de votre site
+- `npm run dev` - Serveur de développement
+- `npm run build` - Build de production
+- `npm run start` - Serveur de production
+- `npm run lint` - Vérification ESLint
 
-### Déploiement local
+## 🎯 Objectif
 
-```bash
-# Installation des dépendances
-npm install
+Cette landing page présente Velvet IG Agent, une solution d'IA conversationnelle qui automatise 100% des conversations Instagram pour les entrepreneurs.
 
-# Démarrage en mode développement
-npm run dev
+## 👨‍💻 Développé par
 
-# Build pour production
-npm run build
-
-# Démarrage en mode production
-npm start
-```
-
-## 📝 Personnalisation
-
-### Modifier le contenu
-
-1. **Titre principal** : `src/components/HeroSection.tsx`
-2. **Avantages** : `src/components/BenefitsSection.tsx`
-3. **Processus** : `src/components/ProcessSection.tsx`
-4. **Tarifs** : `src/components/PricingSection.tsx`
-5. **Témoignages** : `src/components/TestimonialsSection.tsx`
-
-### Modifier les couleurs
-
-Les couleurs sont définies dans les classes Tailwind :
-- **Violet** : `purple-400`, `purple-500`, `purple-600`
-- **Pink** : `pink-400`, `pink-500`, `pink-600`
-- **Fond** : `black`, `gray-900`
-
-### Ajouter votre vidéo YouTube
-
-Remplacez la section placeholder dans `HeroSection.tsx` :
-
-```tsx
-<iframe
-  className="w-full h-full rounded-xl"
-  src="VOTRE_URL_YOUTUBE"
-  title="Démonstration Velvet IG Agent"
-  frameBorder="0"
-  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-  allowFullScreen
-></iframe>
-```
-
-## 🔗 Liens Calendly
-
-Tous les CTA pointent vers votre lien Calendly :
-`https://cal.com/romain-auroux-6dlf0l/ia-conversationnelle-instagram-appel-decouverte`
-
-## 📊 Optimisations
-
-- **Images** : Utilisation de `next/image` pour l'optimisation
-- **Fonts** : Inter chargé via Google Fonts
-- **SEO** : Métadonnées complètes dans `layout.tsx`
-- **Performance** : Lazy loading et optimisations Next.js
-
-## 🎯 Objectifs de conversion
-
-La landing page est conçue pour :
-1. **Capturer l'attention** avec un titre accrocheur
-2. **Expliquer la valeur** avec des bénéfices clairs
-3. **Rassurer** avec des témoignages et garanties
-4. **Convertir** avec des CTA stratégiques
-
-## 📞 Support
-
-Pour toute question ou modification :
-- Email : romain@velvet-ia.com
-- GitHub : Issues du repository
-
----
-
-**Prêt à transformer votre Instagram en machine à convertir ?** 🚀
+Romain Auroux - Spécialiste en automatisation Instagram
