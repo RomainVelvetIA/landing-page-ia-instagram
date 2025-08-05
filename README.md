@@ -1,36 +1,132 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# IA Conversationnelle Instagram - Landing Page
 
-## Getting Started
+Landing page moderne et optimisée pour présenter votre solution d'IA conversationnelle Instagram.
 
-First, run the development server:
+## 🚀 Fonctionnalités
+
+- **Design moderne** : Interface sombre avec accents violets/pink rappelant Instagram
+- **Responsive** : Optimisé pour tous les appareils (mobile, tablette, desktop)
+- **Performance** : Chargement rapide avec Next.js et optimisations
+- **SEO optimisé** : Métadonnées complètes pour un bon référencement
+- **CTA optimisés** : Boutons d'appel à l'action stratégiquement placés
+
+## 🎨 Design
+
+- **Couleurs** : Noir (#000000) avec touches violettes/pink (#8B5CF6, #EC4899)
+- **Typographie** : Inter (Google Fonts) pour une lisibilité optimale
+- **Style** : Moderne, tech, professionnel
+- **Animations** : Transitions fluides et hover effects
+
+## 📱 Sections
+
+1. **Header** : Navigation + CTA principal
+2. **Hero** : Titre accrocheur + espace vidéo YouTube
+3. **Avantages** : 6 bénéfices clés + audience cible
+4. **Processus** : 4 étapes d'implémentation
+5. **Tarifs** : Offre claire (500€ + 99€/mois)
+6. **Témoignages** : Social proof + statistiques
+7. **CTA Final** : Appel à l'action puissant
+8. **Footer** : Liens + contact
+
+## 🛠️ Technologies
+
+- **Next.js 14** : Framework React moderne
+- **TypeScript** : Type safety
+- **Tailwind CSS** : Styling utility-first
+- **Responsive Design** : Mobile-first approach
+
+## 🚀 Déploiement
+
+### Déploiement sur Netlify
+
+1. **Connectez votre repository GitHub** :
+   - Allez sur [Netlify](https://netlify.com)
+   - Cliquez sur "New site from Git"
+   - Connectez votre compte GitHub
+   - Sélectionnez ce repository
+
+2. **Configuration automatique** :
+   - Build command : `npm run build`
+   - Publish directory : `.next`
+   - Node version : 18 (ou plus récent)
+
+3. **Variables d'environnement** (optionnel) :
+   - `NEXT_PUBLIC_SITE_URL` : URL de votre site
+
+### Déploiement local
 
 ```bash
+# Installation des dépendances
+npm install
+
+# Démarrage en mode développement
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+
+# Build pour production
+npm run build
+
+# Démarrage en mode production
+npm start
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 📝 Personnalisation
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+### Modifier le contenu
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+1. **Titre principal** : `src/components/HeroSection.tsx`
+2. **Avantages** : `src/components/BenefitsSection.tsx`
+3. **Processus** : `src/components/ProcessSection.tsx`
+4. **Tarifs** : `src/components/PricingSection.tsx`
+5. **Témoignages** : `src/components/TestimonialsSection.tsx`
 
-## Learn More
+### Modifier les couleurs
 
-To learn more about Next.js, take a look at the following resources:
+Les couleurs sont définies dans les classes Tailwind :
+- **Violet** : `purple-400`, `purple-500`, `purple-600`
+- **Pink** : `pink-400`, `pink-500`, `pink-600`
+- **Fond** : `black`, `gray-900`
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+### Ajouter votre vidéo YouTube
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Remplacez la section placeholder dans `HeroSection.tsx` :
 
-## Deploy on Vercel
+```tsx
+<iframe
+  className="w-full h-full rounded-xl"
+  src="VOTRE_URL_YOUTUBE"
+  title="Démonstration Velvet IG Agent"
+  frameBorder="0"
+  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+  allowFullScreen
+></iframe>
+```
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## 🔗 Liens Calendly
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Tous les CTA pointent vers votre lien Calendly :
+`https://cal.com/romain-auroux-6dlf0l/ia-conversationnelle-instagram-appel-decouverte`
+
+## 📊 Optimisations
+
+- **Images** : Utilisation de `next/image` pour l'optimisation
+- **Fonts** : Inter chargé via Google Fonts
+- **SEO** : Métadonnées complètes dans `layout.tsx`
+- **Performance** : Lazy loading et optimisations Next.js
+
+## 🎯 Objectifs de conversion
+
+La landing page est conçue pour :
+1. **Capturer l'attention** avec un titre accrocheur
+2. **Expliquer la valeur** avec des bénéfices clairs
+3. **Rassurer** avec des témoignages et garanties
+4. **Convertir** avec des CTA stratégiques
+
+## 📞 Support
+
+Pour toute question ou modification :
+- Email : romain@velvet-ia.com
+- GitHub : Issues du repository
+
+---
+
+**Prêt à transformer votre Instagram en machine à convertir ?** 🚀
